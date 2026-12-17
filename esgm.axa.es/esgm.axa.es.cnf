@@ -1,0 +1,24 @@
+[req]
+default_bits=4096
+default_md=sha256
+distinguished_name=req_distinguished_name
+prompt=no
+output_password=
+req_extensions=v3_req
+
+[req_distinguished_name]
+CN=esgm.axa.es
+OU=IT AXA Spain
+O=AXA SA
+L=Madrid
+ST=Madrid
+C=ES
+
+[v3_req]
+# Extensions for certificate request
+basicConstraints=CA:FALSE
+extendedKeyUsage=serverAuth,clientAuth
+subjectAltName=@alt_names
+
+[alt_names]
+DNS.1=esgm.axa.es
